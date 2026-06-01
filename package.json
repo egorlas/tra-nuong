@@ -1,0 +1,13 @@
+{
+  "name": "tranuong-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page Tra Nuong deploy local and Railway",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
